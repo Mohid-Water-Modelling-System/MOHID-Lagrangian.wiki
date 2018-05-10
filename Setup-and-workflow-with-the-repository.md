@@ -4,7 +4,7 @@ This document will provide information to help get started using the MOHID-Lagra
 To begin, the image below gives a visual representation of the topography of the repositories and forks. In addition, it provides some examples for creating a feature branch.
 
 <p align="center">
-<img src="https://i.imgur.com/sNnmKpn.png"/> (1)
+<img src="https://i.imgur.com/sNnmKpn.png"/>
 </p>
 
 # Creating A Fork
