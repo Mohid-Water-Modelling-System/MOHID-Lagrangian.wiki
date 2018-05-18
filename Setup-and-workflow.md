@@ -34,11 +34,13 @@ or directly on GitHub
 <img src="https://i.imgur.com/2ZBHLV4.png?1"/>
 </p>
 
+and then opening using Desktop
+
 <p align="center">
 <img src="https://i.imgur.com/PFG0leU.png?1"/>
 </p>
 
-When this command finishes, a new directory is created called `MOHID-Lagrangian`. This directory is a copy of the remote repository. The default branch that is checked out is called `master`. This master branch is (by default) setup to communicate with the remote branch named master that lives in your fork.
+When this command finishes, a new directory is created called `MOHID-Lagrangian` in your machine. This directory is a copy of the remote repository. The default branch that is checked out is called `master`. This master branch is (by default) setup to communicate with the remote branch named master that lives in your fork.
 
 In addition to a master branch, the `git clone` command sets up an alias named `origin`. `origin` in this case points to the remote repository that you cloned. It is used in several commands as a means of communicated with the remote repository.
 
@@ -59,6 +61,12 @@ There are several ways to setup this example branch. Each has it's own pros and 
 
 `git branch --no-track framework/history_attribute origin/develop`
 
+Using Desktop
+
+<p align="center">
+<img src="https://i.imgur.com/2G7JM9N.png?1"/>
+</p>
+
 The specifics of this command will hopefully be understandable by the end of this document. But as a brief description, this creates a local branch named `framework/history_attribute` that branches off of the current state of the remote branch named `develop` in the remote repository `origin`.
 
 **When creating a branch, it's important to branch off of the correct place.**
@@ -67,6 +75,8 @@ This will make merging and rebasing easier in the future.
 Although the branch has been created, the current working branch as not been changed yet. In order to start working on the new branch, the following command can be used:
 
 `git checkout framework/history_attribute`
+
+**On Destop you simply select the branch from your list and confirm that your current branch is correct.**
 
 While `git checkout` seems to act different to `svn checkout`, it actually is quite similar. In `svn checkout`, you are simply telling svn to pull some version of the remote repository into your local working directory. While in `git checkout`, you are simply telling git to pull some version of the local repository into your working directory.
 
@@ -88,7 +98,18 @@ As explained earlier, the `git checkout` command is used to change which branch 
 Will change the current working directory to be on the local branch named master. Changing the branch changes the contents and state of the working directory to be that of the branch you are switching to. 
 
 # Committing changes
-As you work on your branch, you can choose to stage any of the changes you make and commit them to your local repository. Files can be staged in a few different ways, but only the most basic methods will be covered here. Staging modifications can be done through
+As you work on your branch, you can choose to stage any of the changes you make and commit them to your local repository.
+
+This simplest way is to use Desktop to make a commit
+
+<p align="center">
+<img src="https://i.imgur.com/He9d5d8.png?1"/>
+</p>
+
+[Name the commit](https://chris.beams.io/posts/git-commit/), write a small description if the name is not enough, and press commit to your desired branch. This will only change your local repository, see Push to lear how to phush this new commit to your origin.
+
+For advanced users:
+Files can be staged in a few different ways, but only the most basic methods will be covered here. Staging modifications can be done through
 
 `git add filename`
 
@@ -115,6 +136,12 @@ Which will stage and commit all modifications to currently tracked files. This w
 The only way to propose changes to the main developer repository, and the easiest way to share changes with other developers is through the use of your fork, or remote repository. One of the methods of communicating with a remote repository is through the `git push` command. 
 
 `git push` takes the branch you are currently working on an pushes the changes to a remote branch on a remote repository. If the remote branch does not exist, it will be created.
+
+To push a commit to your origin using Destop use
+
+<p align="center">
+<img src="https://i.imgur.com/Kup4Bzl.png?1"/>
+</p>
 
 As arguments, `git push` requires the alias to a remote repository, and the name of the branch on the remote repository. As an example, using the default `origin` remote repository alias and the branch name we've been working with in this document, the following command can be used to push our changes to our fork.
 
