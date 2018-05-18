@@ -10,6 +10,10 @@ To begin, the image below gives a visual representation of the topography of the
 # Creating A Fork
 In order to begin a new project, the first step is to create a fork of the main remote MOHID-Lagrangian development repository. To create a fork, simply visit the github page for the repository and click the fork button in the top right hand part of the web page.
 
+<p align="center">
+<img src="https://i.imgur.com/24UtRsz.png"/>
+</p>
+
 Pressing the fork button causes github to create a personal copy of the original repository. You gain elevated permissions over the fork, in the sense that you can read, write, and administer this fork. The fork contains all branches that existed in the original repository at the time of creation. It also contains all of the history that was present in the original repository when the fork was created.
 
 If you visit the page for the fork, it will give you the address for the remote repository.
