@@ -1,5 +1,6 @@
 This document will provide information to help get started using the MOHID-Lagrangian github repository.
 
+**We higly advise the use of [GitHub Desktop](https://desktop.github.com/) as a graphical way to manage your interactions with the repositories.**
 
 To begin, the image below gives a visual representation of the topography of the repositories and forks. In addition, it provides some examples for creating a feature branch.
 
@@ -21,11 +22,21 @@ If you visit the page for the fork, it will give you the address for the remote 
 **Your fork is your main conduit for contributions to the main developer repository.**
 
 # Checking out your fork
-Once you have the fork created, and the address for the specific for (we'll use git@github.com:user/MOHID-Lagrangian.git in this example)
+Once you have the fork created you have the address for the specific fork (we'll use git@github.com:user/MOHID-Lagrangian.git in this example)
 
 To begin working, you must create a local repository which is a clone of the remote repository. This is done through the following command:
 
 `git clone git@github.com:user/MOHID-Lagrangian.git`
+
+or directly on GitHub
+
+<p align="center">
+<img src="https://i.imgur.com/2ZBHLV4.png?1"/>
+</p>
+
+<p align="center">
+<img src="https://i.imgur.com/PFG0leU.png?1"/>
+</p>
 
 When this command finishes, a new directory is created called `MOHID-Lagrangian`. This directory is a copy of the remote repository. The default branch that is checked out is called `master`. This master branch is (by default) setup to communicate with the remote branch named master that lives in your fork.
 
