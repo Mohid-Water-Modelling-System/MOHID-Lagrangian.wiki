@@ -1,7 +1,25 @@
-How to keep your fork's branches in sync with https://github.com/RBCanelas/MOHID-Lagrangian.
+How to keep your fork's branches in sync
 ======================================================================================================
 
 Because a fork is created as a snapshot of another repository, the branches in the fork **don't** auto-update with the original repository. The syncing of branches between repositories must be done manually through the use of your local clone.
+
+# Updating online
+Open **your fork** of the repository. Click on Compare:
+
+[img]https://i.imgur.com/qIvL9mk.png[/img]
+
+This will open a page titled Comparing Changes and if you look carefully you'll have jumped to the upstream version of the repository. If you were to do a regular pull request then this makes sense as you'd be bringing your changes into the upstream version. But in this case we want to flip the direction and pull changes from the original version to our fork.
+You will get the notification "There isn't anything to compare. The original repository is up to date with all commits from your fork. Try switching the base for your comparison." Click on switching the base on this page:
+
+[img]https://i.imgur.com/dF0elod.png[/img]
+
+Click on compare across forks to get back your base fork option. Change the head fork to the upstream original repository.
+Then you get to see all the commits made to original repository after the day you forked it. Click on "Click to create a pull request":
+
+[img]https://i.imgur.com/JyEr3ew.png[/img]
+
+Note that this pull request is to you! So you can confirm that it's ok and merge it when necessary. And if there are any merge conflicts then it's up to you to figure out what's gone wrong and sort them out. Give the pull request a title and maybe a description and click send pull request. On the next page, scroll to the bottom of the page and click merge pull request and confirm merge. Your fork will be updated!
+# A more automatic way
 
 There are two parts to this. The first part only has to be done once per local repository.
 
@@ -17,3 +35,4 @@ There are two parts to this. The first part only has to be done once per local r
 1. "Push" your local version of master onto your fork: `git push origin master`
 
 The above example uses `master` as the branch to sync. Replacing `master` with any branch name syncs that  branch instead.
+
