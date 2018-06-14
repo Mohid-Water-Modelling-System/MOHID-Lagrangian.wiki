@@ -12,25 +12,25 @@ Every entity on your code should be commented - Programs, Modules, Routines and 
 
 A minimal header should include author and a brief description. @author is used.
 
-    `!------------------------------------------------------------------------------`
-    `!        FANCY HEADER WITH FANCY NAMES`
-    `!------------------------------------------------------------------------------`
-    `! TITLE         : project name`
-    `! PROJECT       : sub-project name`
-    `! MODULE        : name of the module or program`
-    `! URL           : ...`
-    `! AFFILIATION   : ...`
-    `! DATE          : ...`
-    `! REVISION      : ... V 0.15`
-    `!> @author`
-    `!> Author name goes here`
-    `!`
-    `! DESCRIPTION:`
-    `!> Module to hold the simulation class and its methods`
-    `!------------------------------------------------------------------------------`
-    `module simulation_mod`
-             `!Some very interesting code here`
-    `end module simulation_mod
+    !------------------------------------------------------------------------------
+    !        FANCY HEADER WITH FANCY NAMES`
+    !------------------------------------------------------------------------------
+    ! TITLE         : project name
+    ! PROJECT       : sub-project name
+    ! MODULE        : name of the module or program
+    ! URL           : ...
+    ! AFFILIATION   : ...
+    ! DATE          : ...
+    ! REVISION      : ... V 0.15
+    !> @author
+    !> Author name goes here
+    !
+    ! DESCRIPTION:
+    !> Module to hold the simulation class and its methods
+    !------------------------------------------------------------------------------
+    module simulation_mod
+             !Some very interesting code here
+    end module simulation_mod
 
 ## Routines 
 
