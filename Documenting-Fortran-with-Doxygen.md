@@ -36,27 +36,22 @@ A minimal header should include author and a brief description. @author is used.
 
 A small header with a brief description should be available. @author & @brief should be used. For routines with input arguments @param[in] should also be used to list them. Note the 'self' argument is not listed or documented as this is the binding argument of this special subroutine (it's actually a method, or a 'procedure' in Fortran). You can of course describe it and list it.
 
-   ` !---------------------------------------------------------------------------`
-
-    `!> @author your name and affiliation`
-
-    `!> @brief`
-
-    `!> Simulation run method. Runs the initialized case main time cycle.`
-
-    `!> @param[in] casefilename`
-
-    `!---------------------------------------------------------------------------`
-    `subroutine run(self, casefilename)`
-    `implicit none`
-    `class(simulation_class), intent(inout) :: self`
-    `type(string), intent(in) :: casefilename         !< case file name`
-    `!main time cycle`
-    `do while (Globals%SimTime .LT. Globals%Parameters%TimeMax)`
-        `!Do your amazing things here :D`
-        `Globals%SimTime = Globals%SimTime + Globals%SimDefs%dt`
-    `end do`
-    `end subroutine run`
+    !---------------------------------------------------------------------------
+    !> @author your name and affiliation
+    !> @brief
+    !> Simulation run method. Runs the initialized case main time cycle.
+    !> @param[in] casefilename
+    !---------------------------------------------------------------------------
+    subroutine run(self, casefilename)
+    implicit none
+    class(simulation_class), intent(inout) :: self
+    type(string), intent(in) :: casefilename         !< case file name
+    !main time cycle`
+    do while (Globals%SimTime .LT. Globals%Parameters%TimeMax)
+        !Do your amazing things here :D
+        Globals%SimTime = Globals%SimTime + Globals%SimDefs%dt
+    end do
+    end subroutine run
 
 ## Variables 
 
