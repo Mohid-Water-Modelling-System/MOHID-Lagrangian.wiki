@@ -30,8 +30,7 @@ A minimal header should include author and a brief description. @author is used.
     `!------------------------------------------------------------------------------`
     `module simulation_mod`
              `!Some very interesting code here`
-    `end module simulation_mod`
-
+    `end module simulation_mod
 
 ## Routines 
 
