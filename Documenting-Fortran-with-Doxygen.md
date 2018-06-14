@@ -46,27 +46,29 @@ A small header with a brief description should be available. @author & @brief sh
     implicit none
     class(simulation_class), intent(inout) :: self
     type(string), intent(in) :: casefilename         !< case file name
-    !main time cycle`
+
+    !main time cycle
     do while (Globals%SimTime .LT. Globals%Parameters%TimeMax)
         !Do your amazing things here :D
         Globals%SimTime = Globals%SimTime + Globals%SimDefs%dt
     end do
+
     end subroutine run
 
 ## Variables 
 
 All of the main variables should be described as they are declared. Try to provide units and default values if these exist. Remember the '!<' comment symbol is reserved by default for inline commenting. 
 
-    `type constants_t    !< Case Constants class`
-        `type(vector) :: Gravity             !< Gravitational acceleration vector (default=(0 0 -9.81)) (m s-2)`
-        `real(prec)   :: Z0 = 0.0            !< Reference local sea level`
-        `real(prec)   :: Rho_ref = 1000.0    !< Reference density of the medium (default=1000.0) (kg m-3)`
-    `contains`
-    `procedure :: setgravity`
-    `procedure :: setz0`
-    `procedure :: setrho`
-    `procedure :: print => printconstants`
-    `end type`
+    type constants_t    !< Case Constants class
+        type(vector) :: Gravity             !< Gravitational acceleration vector (default=(0 0 -9.81)) (m s-2)
+        real(prec)   :: Z0 = 0.0            !< Reference local sea level
+        real(prec)   :: Rho_ref = 1000.0    !< Reference density of the medium (default=1000.0) (kg m-3)
+    contains
+    procedure :: setgravity
+    procedure :: setz0
+    procedure :: setrho
+    procedure :: print => printconstants
+    end type
 
 # Creating Groups
 
@@ -74,26 +76,26 @@ Doxygen has mechanisms to group things together. One mechanism works at a global
 
 First we define the KEYWORD group on the beguining of our main source file
 
-    `!> @defgroup KEYWORDS These are Keyword variables, and they receive special treatment`
-    `!> @{`
-    `!> @}`
+    !> @defgroup KEYWORDS These are Keyword variables, and they receive special treatment
+    !> @{
+    !> @}
 
 At any point in our code, we can invoke this group and set any member (module, subroutine, variable, program, other groups) as a part of our group like this.
 
-    `type parameters_t   !< Parameters class`
-        `!> @defgroup KEYWORDS Keywords`
-        `!> @{`
-        `integer    :: Integrator = 1        !< Integration Algorithm 1:Verlet, 2:Symplectic, 3:RK4 (default=1)`
-        `real(prec) :: CFL = 0.5             !< Courant Friedrichs Lewy condition number`
-        `real(prec) :: WarmUpTime = 0.0      !< Time to freeze the tracers at simulation start (warmup) (s) (default=0.0)`
-        `real(prec) :: TimeMax = MV          !< Simulation duration (s)`
-        `real(prec) :: TimeOut = MV          !< Time out data (1/Hz)`
-        `!> @}`
-    `contains`
-    `procedure :: setparameter`
-    `procedure :: check`
-    `procedure :: print => printsimparameters`
-    `end type`
+    type parameters_t   !< Parameters class
+        !> @defgroup KEYWORDS Keywords
+        !> @{
+        integer    :: Integrator = 1        !< Integration Algorithm 1:Verlet, 2:Symplectic, 3:RK4 (default=1)
+        real(prec) :: CFL = 0.5             !< Courant Friedrichs Lewy condition number
+        real(prec) :: WarmUpTime = 0.0      !< Time to freeze the tracers at simulation start (warmup) (s) (default=0.0)
+        real(prec) :: TimeMax = MV          !< Simulation duration (s)
+        real(prec) :: TimeOut = MV          !< Time out data (1/Hz)
+        !> @}
+    contains
+    procedure :: setparameter
+    procedure :: check
+    procedure :: print => printsimparameters
+    end type
 
 Notice we added only the variables inside the variable (type) 'parameters_t', and they are still commented normally.
 
