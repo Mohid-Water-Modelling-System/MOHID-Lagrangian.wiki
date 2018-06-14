@@ -50,7 +50,7 @@ A small header with a brief description should be available. @author & @brief sh
     `do while (Globals%SimTime .LT. Globals%Parameters%TimeMax)`
         `!Do your amazing things here :D`
         `Globals%SimTime = Globals%SimTime + Globals%SimDefs%dt`
-    `enddo`
+    `end do`
     `end subroutine run`
 
 ## Variables 
